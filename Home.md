@@ -76,7 +76,7 @@ While on any page of the site:
     - When i'm on the `/bookings/:id` page
       - I can click on a booking  and edit it's properties
         - So that I can make it more descriptive towards what I had originally intended.
-### Delete Tags
+### Delete Bookings
   - As a logged in user, i would like to be able to delete/cancel bookings that I have created
     - When i'm on the `/bookings/:id` page
       - I can click on a booking and delete/cancel it
